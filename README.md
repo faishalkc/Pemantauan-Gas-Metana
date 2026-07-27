@@ -1,4 +1,4 @@
-# Sistem Pemantauan Gas Metana Berbasis Web dengan Protokol Komunikasi CoAP
+# Sistem Pemantauan Gas Metana
 
 Sistem pemantauan gas metana berbasis Internet of Things (IoT) yang memanfaatkan sensor MQ-5, NodeMCU ESP8266, serta protokol komunikasi **CoAP (Constrained Application Protocol)** untuk mengirimkan data sensor menuju aplikasi berbasis web secara real-time.
 
