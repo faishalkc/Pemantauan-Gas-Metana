@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #0572BA;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    max-width: 740px; /* Batasan lebar maksimal */
+    width: 100%;
+}
+
+/* Tampilan login */
+.login {
+    width: 400px;
+    padding: 20px;
+}
+
+form {
+    width: 100%;
+    max-width: 300px;
+    margin: 20px auto;
+}
+
+h2 {
+    text-align: center;
+}
+
+hr {
+    border-top: 2px solid #212529;
+}
+
+p {
+    text-align: center;
+    margin: 10px 0;
+}
+
+form label {
+    display: block;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    outline: none;
+    margin-top: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    color: white;
+    font-size: 16px;
+    background: #212529;
+    border: none;
+    border-radius: 5px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #d36c07;
+}
+
+button:active {
+    background: #b90000;
+}
+
+/* Bagian kanan (gambar) */
+.right {
+    background: #d5d5d5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    padding: 20px;
+}
+
+.right img {
+    width: 200px;
+    height: auto;
+    margin: 50px;
+}
+
+/* RESPONSIVE: Hilangkan .right di layar kecil */
+@media screen and (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .right {
+        display: none;
+    }
+
+    .login {
+        width: 100%;
+    }
+}
