@@ -4,6 +4,24 @@ Sistem pemantauan gas metana berbasis Internet of Things (IoT) yang memanfaatkan
 
 Sistem ini dikembangkan untuk memantau konsentrasi gas metana, menyimpan riwayat data ke database, serta menampilkan hasil pemantauan melalui dashboard web yang interaktif.
 
+## Screenshot
+
+### Dashboard
+
+<img width="1920" height="1080" alt="Screenshot (635)" src="https://github.com/user-attachments/assets/93514335-7478-4221-957b-f6f320cff05e" />
+
+### Grafik Monitoring
+
+<img width="1920" height="1080" alt="Screenshot (640)" src="https://github.com/user-attachments/assets/46a70f55-97e4-40e9-b69e-cc4499663a9f" />
+
+### Riwayat Data
+
+<img width="1920" height="1080" alt="Screenshot (637)" src="https://github.com/user-attachments/assets/9aa7f7b0-2f65-45db-8b7c-8c9601da3b94" />
+
+### Login
+
+<img width="1920" height="1080" alt="Screenshot (634)" src="https://github.com/user-attachments/assets/7504f2de-d86c-4f5a-a25e-e3d809e6772c" />
+
 ## Fitur
 
 - Monitoring kadar gas metana secara real-time
