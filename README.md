@@ -1,6 +1,6 @@
 # Sistem Pemantauan Gas Metana
 
-Sistem pemantauan gas metana berbasis Internet of Things (IoT) yang memanfaatkan sensor MQ-5, NodeMCU ESP8266, serta protokol komunikasi **CoAP (Constrained Application Protocol)** untuk mengirimkan data sensor menuju aplikasi berbasis web secara real-time.
+Sistem pemantauan gas metana berbasis Internet of Things (IoT) yang memanfaatkan sensor MQ-5, NodeMCU ESP8266, ESP32, serta protokol komunikasi **CoAP (Constrained Application Protocol)** untuk mengirimkan data sensor menuju aplikasi berbasis web secara real-time.
 
 Sistem ini dikembangkan untuk memantau konsentrasi gas metana, menyimpan riwayat data ke database, serta menampilkan hasil pemantauan melalui dashboard web yang interaktif.
 
@@ -49,8 +49,6 @@ Sistem ini dikembangkan untuk memantau konsentrasi gas metana, menyimpan riwayat
 - Bootstrap
 - Chart.js
 - CoAP Simple Library
-- ESP8266WiFi
-- WiFiUDP
 
 ## Arsitektur Sistem
 
@@ -58,11 +56,13 @@ Sistem ini dikembangkan untuk memantau konsentrasi gas metana, menyimpan riwayat
 Sensor MQ-5
       │
       ▼
-NodeMCU ESP8266
+CoAP Client
+(NodeMCU ESP8266)
       │
       │ CoAP (UDP)
       ▼
-CoAP Server
+ESP32
+(CoAP Server)
       │
       ▼
 Database MySQL
@@ -98,9 +98,9 @@ web/
 ## Cara Kerja Sistem
 
 1. Sensor MQ-5 membaca konsentrasi gas metana.
-2. NodeMCU ESP8266 mengolah hasil pembacaan sensor.
+2. CoAP Client (NodeMCU ESP8266) mengolah hasil pembacaan sensor.
 3. Data dikirim menggunakan protokol CoAP melalui jaringan Wi-Fi.
-4. Server menerima data dan menyimpannya ke database MySQL.
+4. CoAP Server (ESP32) menerima data dan menyimpannya ke database MySQL melalui PHP.
 5. Website menampilkan data monitoring dan grafik secara real-time.
 6. Sistem juga mencatat transmission delay sebagai parameter evaluasi komunikasi.
 
